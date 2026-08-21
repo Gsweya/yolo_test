@@ -1,0 +1,7 @@
+# Core dependencies for the YOLO fingerprint detection project
+# Install PyTorch FIRST (CPU or CUDA build - see README), then:
+#   pip install -r requirements.txt
+
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+numpy>=1.26.0

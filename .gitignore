@@ -1,1 +1,30 @@
-/.vscode
+# ===== IDE / Editor =====
+.vscode/
+.idea/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ===== Model weights (large binaries - auto-downloaded by Ultralytics) =====
+*.pt
+*.onnx
+*.engine
+
+# ===== Videos / large media =====
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ===== YOLO training output =====
+runs/
+
+# ===== OS junk =====
+Thumbs.db
+desktop.ini
+.DS_Store
