@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 
 model = YOLO('yolov8x.pt')
-cap = cv2.VideoCapture('your_video.mp4')
+cap = cv2.VideoCapture('video_.mp4')
 
 fps = cap.get(cv2.CAP_PROP_FPS)  # matches source video's FPS
 width = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH))
