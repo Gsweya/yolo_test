@@ -20,6 +20,9 @@ env/
 *.avi
 *.mov
 *.mkv
+# ...but keep the project's source & output videos
+!SOURCES/*.mp4
+!OUTPUTS/*.mp4
 
 # ===== YOLO training output =====
 runs/
