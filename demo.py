@@ -2,7 +2,7 @@ import cv2
 from ultralytics import YOLO
 
 
-model = YOLO('yolov8n.pt')  # or yolov8n.pt to test first
+model = YOLO('yolov8x.pt')  # or yolov8n.pt to test first
 cap = cv2.VideoCapture(1)
 
 while True:
