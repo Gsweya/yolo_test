@@ -2,7 +2,7 @@
 
 For every source folder, the script chooses a fixed number of images (10 by
 default), assigns those images evenly across the labellers, and saves rotations
-at 0, 15, ..., 345 degrees under one folder per labeller.
+at 0, 30, ..., 330 degrees under one folder per labeller.
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ import numpy as np
 LABELLERS = ["Galanda", "Clemence", "Ernest", "Mulega", "Jamila", "George", "Allen"]
 SOURCE_FOLDERS = ("object_detection", "segmentation_pick")
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp", ".tif", ".tiff"}
-ROTATION_ANGLES = range(0, 360, 15)  # 360 is identical to 0, so omit it.
+ROTATION_ANGLES = range(0, 360, 30)  # 360 is identical to 0, so omit it.
 
 
 def image_files(folder: Path) -> list[Path]:
