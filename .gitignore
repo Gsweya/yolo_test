@@ -27,6 +27,20 @@ env/
 # ===== YOLO training output =====
 runs/
 
+# ===== Private datasets and generated labelling batches =====
+archive/
+archive.zip
+dataset_/
+outputs/
+labelling_batches/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.csv
+
 # ===== OS junk =====
 Thumbs.db
 desktop.ini
